@@ -47,14 +47,14 @@ def main(roots):
                         handle.seek(0)
                         data = handle.read()
                 except OSError as error:
-                    print("COULD NOT READ", path, error)
+                    print("COULD NOT READ", ascii(path), error.strerror)
                     continue
                 scanned += 1
                 markers = [m.decode() for m in MARKERS if m in data]
                 entries = embedded_zip_entries(data)
                 if markers or entries:
                     suspicious += 1
-                    print("SUSPICIOUS", path)
+                    print("SUSPICIOUS", ascii(path))
                     print("   strings:", ", ".join(markers) or "none")
                     print("   embedded files:", entries[:6] or "none")
     print("ELF files scanned: %d, suspicious: %d" % (scanned, suspicious))
