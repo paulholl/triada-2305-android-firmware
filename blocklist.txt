@@ -1,0 +1,8 @@
+# Triada servers hardcoded in the analysed firmware. Block the whole domain.
+wo87sf.com
+lzgefon.com
+0gubvi.com
+s6jvxl.com
+he2o9t.com
+# AiotFota silent installer. Not shown to be Triada.
+fota.atsota.com
